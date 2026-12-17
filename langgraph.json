@@ -1,0 +1,5 @@
+{
+  "dependencies": ["."],
+  "graphs": { "team": "./src/agent_team/graph.py:graph" },
+  "env": ".env"
+}
